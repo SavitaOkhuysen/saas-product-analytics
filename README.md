@@ -4,9 +4,7 @@ A product analytics case study analyzing 7,043 real customer records from a subs
 
 ## Dataset
 
-IBM Telco Customer Churn dataset (7,043 customers) with contract types, service subscriptions, tenure, payment methods, charges, and churn status. This is real data, not synthetic. Source: [IBM Telco Customer Churn Dataset](https://github.com/IBM/telco-customer-churn-on-icp4d/blob/master/data/Telco-Customer-Churn.csv)
-
-Source: IBM Sample Datasets (public domain)
+IBM Telco Customer Churn dataset (7,043 customers) with contract types, service subscriptions, tenure, payment methods, charges, and churn status. This is real data, not synthetic. Source: [IBM Telco Customer Churn Dataset](https://github.com/IBM/telco-customer-churn-on-icp4d/blob/master/data/Telco-Customer-Churn.csv) (public domain, via Kaggle)
 
 ## Business Questions
 
